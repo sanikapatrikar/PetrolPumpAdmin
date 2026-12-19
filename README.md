@@ -31,8 +31,3 @@ A web-based Petrol Pump Management System developed for managing daily petrol pu
 3. Create a `.env` file with the required environment variables.
 4. Start the server.
 
-## Contributors
-
-- Sanika Patrikar
-- Harsha Rokade
-- Aditya Jadhav
